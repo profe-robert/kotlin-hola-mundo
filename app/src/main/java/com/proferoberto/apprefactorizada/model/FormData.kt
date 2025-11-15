@@ -1,0 +1,6 @@
+package com.proferoberto.apprefactorizada.model
+
+data class FormData(
+    val name: String = "",
+    val email: String = ""
+)

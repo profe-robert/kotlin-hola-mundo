@@ -1,0 +1,19 @@
+package com.proferoberto.apprefactorizada.model
+
+import androidx.room.Entity
+import androidx.room.PrimaryKey
+
+@Entity(tableName = "producto")
+data class Producto(
+    @PrimaryKey(autoGenerate = true)
+    val id: Int = 0,
+    val nombre: String,
+    val precio: Int,
+    val descripcion: String
+)
+//data class Producto(
+//    val id: Int,
+//    val nombre: String,
+//    val precio: Int,
+//    val imagen: Int
+//}
